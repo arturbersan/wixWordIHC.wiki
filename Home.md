@@ -6,7 +6,14 @@
     Esse documento está dividido nas seguintes partes. Primeiro uma introdução, que englobará uma breve descrição do escopo do projeto. O tópico 2, tratará sobre a descrição do problema, o tópico 3, terá como abordagem os recursos do produto de forma mais aprofundada e o tópico 4, terá como objetivo principal, demostrar as restrições do projeto e no tópico 5, as necessidades dos envolvidos.
 
 #2. Descrição do Problema
+    Problema de dificuldade em avaliar o interesse dos  participantes e palestrantes sobre a palestra que será ministrada pelo Congresso em Engenharia de Software - CES na FGA.
 
+    Afeta os palestrantes e os participantes da palestra
+
+    Cujo o impacto é dificuldade em emitir certificado para os envolvidos
+
+    Uma boa solução seria...
+    
 #3. Recursos
 
 #4. Restrições
