@@ -20,8 +20,11 @@ Uma boa solução seria...
 
 #5. Principais Necessidades dos Usuários ou dos Envolvidos
 
+O evento precisa manter o registro dos membros que tinham interesse, e quantos realmente participaram. Para assim, verificar a verdadeira quantidade de usuários interessados nos temas. As principais necessidades idêntificadas para o site são descritas abaixo, junto com a possível solução para ela.
+
 |Necessidade do cliente|Preocupações|Soluções Propostas|
 |-----------|------------|------------------|
 |Registar participantes interessados|Todos os participantes devem se registrar com todos os dados necessários|Um espaço para os usuários se registrarem|
 |Registrar os possíveis palestrantes e o conteúdo de suas palestras|O palestrante deve ser capaz de alterar o roteiro de sua palestra|Uma página para cadastro de palestrantes, com opção de alterar as informações do seminário|
 |Emitir certificados de participação|Não emitir certificados para os ausentes|Criar uma página no qual o usuário faz o pedido para gerar certificado de participação|
+|Saber os usuários presentes| |Uma página com uma lista de confirmação de presença na entrada ou saída do evento|
