@@ -25,6 +25,8 @@ Uma boa solução seria...
 * **Exibir usuários cadastrados:** Neste recurso mostramos uma lista de usuários que foram cadastrados, para que os mesmo sejam confirmados suas presenças no evento.
 
 #4. Restrições
+* **O sistema apresentado, terá uma difícil comunicação com estrangeiros, pois ele não será traduzido da sua língua materna(o português). 
+* **O sistema é dependente de internet, sem esta conexão não há como acessar a aplicação.
 
 #5. Principais Necessidades dos Usuários ou dos Envolvidos
 
