@@ -1,11 +1,14 @@
 #1. Introdução
 ## 1.1 Escopo:
+
 Esse Projeto terá como objetivo, registrar os interessados em participar sobre uma palestra ministrada pelo Congresso em Engenharia de Software - CES que será realizada na FGA dia 7 de abril das 12:20 até às 13:40 para que seja possível emitir certificados para quem for participar e/ou avaliar o interesse entre os participantes(palestrantes e participantes). 
 
 ## 1.2 Visão geral do software
+
 Esse documento está dividido nas seguintes partes. Primeiro uma introdução, que englobará uma breve descrição do escopo do projeto. O tópico 2, tratará sobre a descrição do problema, o tópico 3, terá como abordagem os recursos do produto de forma mais aprofundada e o tópico 4, terá como objetivo principal, demostrar as restrições do projeto e no tópico 5, as necessidades dos envolvidos.
 
 #2. Descrição do Problema
+
 Problema de dificuldade em avaliar o interesse dos  participantes e palestrantes sobre a palestra que será ministrada pelo Congresso em Engenharia de Software - CES na FGA.
 
 Afeta os palestrantes e os participantes da palestra
