@@ -19,10 +19,9 @@ Uma boa solução seria...
    
 #3. Recursos
 
-* **Cadastrar possíveis participantes interessados:** Neste recurso possibilitamos que pessoas interessadas em participar do evento possam se cadastrar, para assim efetuarem suas inscrições.
-* **Cadastrar palestras e seus palestrantes:** Neste recurso possibilitamos que um palestrante cadastra sua palestra, para que os demais usuário saibam sobre o assunto da mesma, podendo também modificar informações sobre o seminário.
-* **Emitir certificados de participação:** Neste recurso possibilitamos ao usuário que peça ao sistema, que o mesmo emita um certificado de sua participação no evento.
-* **Exibir usuários cadastrados:** Neste recurso mostramos uma lista de usuários que foram cadastrados, para que os mesmo sejam confirmados suas presenças no evento.
+* **Emitir certificados de participação:** Neste recurso possibilitamos ao usuário que peça por email que os organizadores façam a emissão de um certificado de sua participação no evento.
+* **Exibir usuários cadastrados:** Neste recurso mostramos uma lista de usuários que participaram do evento, para que os mesmo sejam confirmados suas presenças no evento.
+* **Visualizar quais seminários acontecerão:** Neste recurso os usuários poderão ver quis os seminários para o próximo CESGama.
 
 #4. Restrições
 * O sistema apresentado, terá uma difícil comunicação com estrangeiros, pois ele não será traduzido da sua língua materna(o português). 
