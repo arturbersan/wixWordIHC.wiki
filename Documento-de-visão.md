@@ -19,7 +19,10 @@ Uma boa solução seria...
    
 #3. Recursos
 
-* 
+* **Cadastrar possíveis participantes interessados:** Neste recurso possibilitamos que pessoas interessadas em participar do evento possam se cadastrar, para assim efetuarem suas inscrições.
+* **Cadastrar palestras e seus palestrantes:** Neste recurso possibilitamos que um palestrante cadastra sua palestra, para que os demais usuário saibam sobre o assunto da mesma, podendo também modificar informações sobre o seminário.
+* **Emitir certificados de participação:** Neste recurso possibilitamos ao usuário que peça ao sistema, que o mesmo emita um certificado de sua participação no evento.
+* **Exibir usuários cadastrados:** Neste recurso mostramos uma lista de usuários que foram cadastrados, para que os mesmo sejam confirmados suas presenças no evento.
 
 #4. Restrições
 
