@@ -19,6 +19,8 @@ Uma boa solução seria...
    
 #3. Recursos
 
+* 
+
 #4. Restrições
 
 #5. Principais Necessidades dos Usuários ou dos Envolvidos
